@@ -1,0 +1,1591 @@
+{
+  "rooms": [
+    {
+      "title": "Сценарии",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "scene",
+                "data": {
+                  "title": "Сценарий",
+                  "subtitle": "Весь дом",
+                  "main": "Выключить всё",
+                  "icon": "󰐥",
+                  "command_topic": "fluxa-demo/home/scenes/all-off/set",
+                  "payload": "START"
+                }
+              },
+              {
+                "type": "scene",
+                "data": {
+                  "title": "Сценарий",
+                  "subtitle": "Гостиная",
+                  "main": "Вечер",
+                  "icon": "󰖚",
+                  "command_topic": "fluxa-demo/living/scenes/evening/set",
+                  "payload": "START"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "scene",
+                "data": {
+                  "title": "Сценарий",
+                  "subtitle": "Гостиная",
+                  "main": "Кино",
+                  "icon": "󰿎",
+                  "command_topic": "fluxa-demo/living/scenes/movie/set",
+                  "payload": "START"
+                }
+              },
+              {
+                "type": "scene",
+                "data": {
+                  "title": "Сценарий",
+                  "subtitle": "Весь дом",
+                  "main": "Уборка",
+                  "icon": "󰃢",
+                  "command_topic": "fluxa-demo/home/scenes/clean/set",
+                  "payload": "START"
+                }
+              },
+              {
+                "type": "scene",
+                "data": {
+                  "title": "Сценарий",
+                  "subtitle": "Спальня",
+                  "main": "Сон",
+                  "icon": "󰖔",
+                  "command_topic": "fluxa-demo/bedroom/scenes/sleep/set",
+                  "payload": "START"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "sensors": [
+        {
+          "title": "На улице",
+          "unit": "°C",
+          "state_topic": "fluxa-demo/outdoor/temperature/state"
+        }
+      ]
+    },
+    {
+      "title": "Освещение",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "light",
+                "data": {
+                  "title": "Подсветка",
+                  "subtitle": "Гостиная",
+                  "icon": "󰟖",
+                  "power_command_topic": "fluxa-demo/living/strip/power/set",
+                  "power_state_topic": "fluxa-demo/living/strip/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/living/strip/brightness/set",
+                    "state_topic": "fluxa-demo/living/strip/brightness/state",
+                    "scale": 100
+                  },
+                  "color": {
+                    "command_topic": "fluxa-demo/living/strip/color/set",
+                    "format": "rgb"
+                  }
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Люстра",
+                  "subtitle": "Гостиная",
+                  "icon": "󱞓",
+                  "power_command_topic": "fluxa-demo/living/light/power/set",
+                  "power_state_topic": "fluxa-demo/living/light/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/living/light/brightness/set",
+                    "state_topic": "fluxa-demo/living/light/brightness/state",
+                    "scale": 255
+                  },
+                  "temperature": {
+                    "command_topic": "fluxa-demo/living/light/temperature/set",
+                    "state_topic": "fluxa-demo/living/light/temperature/state",
+                    "min": 2700,
+                    "max": 6500,
+                    "unit": "K"
+                  }
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "light",
+                "data": {
+                  "title": "Бра",
+                  "subtitle": "Гостиная",
+                  "icon": "󰤜",
+                  "power_command_topic": "fluxa-demo/living/sconce/power/set",
+                  "power_state_topic": "fluxa-demo/living/sconce/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Споты",
+                  "subtitle": "Кухня",
+                  "icon": "󱞛",
+                  "power_command_topic": "fluxa-demo/kitchen/spots/power/set",
+                  "power_state_topic": "fluxa-demo/kitchen/spots/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/kitchen/spots/brightness/set",
+                    "state_topic": "fluxa-demo/kitchen/spots/brightness/state",
+                    "scale": 100
+                  }
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Лента",
+                  "subtitle": "Кухня",
+                  "icon": "󱁑",
+                  "power_command_topic": "fluxa-demo/kitchen/strip/power/set",
+                  "power_state_topic": "fluxa-demo/kitchen/strip/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/kitchen/strip/brightness/set",
+                    "state_topic": "fluxa-demo/kitchen/strip/brightness/state",
+                    "scale": 100
+                  },
+                  "color": {
+                    "command_topic": "fluxa-demo/kitchen/strip/color/set",
+                    "format": "hex"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "light",
+                "data": {
+                  "title": "Лампа",
+                  "subtitle": "Кабинет",
+                  "icon": "󰥟",
+                  "power_command_topic": "fluxa-demo/office/lamp/power/set",
+                  "power_state_topic": "fluxa-demo/office/lamp/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/office/lamp/brightness/set",
+                    "state_topic": "fluxa-demo/office/lamp/brightness/state",
+                    "scale": 100
+                  },
+                  "temperature": {
+                    "command_topic": "fluxa-demo/office/lamp/temperature/set",
+                    "state_topic": "fluxa-demo/office/lamp/temperature/state",
+                    "min": 2700,
+                    "max": 6500,
+                    "unit": "K"
+                  }
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Торшер",
+                  "subtitle": "Спальня",
+                  "icon": "󰣝",
+                  "power_command_topic": "fluxa-demo/bedroom/lamp/power/set",
+                  "power_state_topic": "fluxa-demo/bedroom/lamp/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/bedroom/lamp/brightness/set",
+                    "state_topic": "fluxa-demo/bedroom/lamp/brightness/state",
+                    "scale": 100
+                  }
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "light",
+                "data": {
+                  "title": "Ночник",
+                  "subtitle": "Спальня",
+                  "icon": "󱩌",
+                  "power_command_topic": "fluxa-demo/bedroom/night/power/set",
+                  "power_state_topic": "fluxa-demo/bedroom/night/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Зеркало",
+                  "subtitle": "Ванная",
+                  "icon": "󱞟",
+                  "power_command_topic": "fluxa-demo/bathroom/mirror/power/set",
+                  "power_state_topic": "fluxa-demo/bathroom/mirror/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "brightness": {
+                    "command_topic": "fluxa-demo/bathroom/mirror/brightness/set",
+                    "state_topic": "fluxa-demo/bathroom/mirror/brightness/state",
+                    "scale": 100
+                  },
+                  "temperature": {
+                    "command_topic": "fluxa-demo/bathroom/mirror/temperature/set",
+                    "state_topic": "fluxa-demo/bathroom/mirror/temperature/state",
+                    "min": 153,
+                    "max": 500,
+                    "unit": "mired"
+                  }
+                }
+              },
+              {
+                "type": "light",
+                "data": {
+                  "title": "Фонари",
+                  "subtitle": "Терраса",
+                  "icon": "󱁔",
+                  "power_command_topic": "fluxa-demo/terrace/lanterns/power/set",
+                  "power_state_topic": "fluxa-demo/terrace/lanterns/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Переключатели",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "switch",
+                "data": {
+                  "title": "Вытяжка",
+                  "subtitle": "Гостиная",
+                  "icon": "󰈐",
+                  "color": "color_green",
+                  "power_command_topic": "fluxa-demo/living/fan/power/set",
+                  "power_state_topic": "fluxa-demo/living/fan/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "title": "Розетка",
+                  "subtitle": "Кабинет",
+                  "icon": "󰟧",
+                  "color": "color_blue",
+                  "power_command_topic": "fluxa-demo/office/socket/power/set",
+                  "power_state_topic": "fluxa-demo/office/socket/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "switch",
+                "data": {
+                  "title": "Вентилятор",
+                  "subtitle": "Ванная",
+                  "icon": "󰈐",
+                  "color": "color_cyan",
+                  "power_command_topic": "fluxa-demo/bathroom/fan/power/set",
+                  "power_state_topic": "fluxa-demo/bathroom/fan/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "title": "Полив",
+                  "subtitle": "Сад",
+                  "icon": "󱁟",
+                  "color": "color_mint",
+                  "power_command_topic": "fluxa-demo/garden/irrigation/power/set",
+                  "power_state_topic": "fluxa-demo/garden/irrigation/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "switch",
+                "data": {
+                  "title": "Фонтан",
+                  "subtitle": "Сад",
+                  "icon": "󰥫",
+                  "color": "color_blue",
+                  "power_command_topic": "fluxa-demo/garden/fountain/power/set",
+                  "power_state_topic": "fluxa-demo/garden/fountain/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Шторы и жалюзи",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Портьеры",
+                  "subtitle": "Гостиная",
+                  "icon_open": "󱡆",
+                  "icon_close": "󱡇",
+                  "orientation": "horizontal",
+                  "open_command_topic": "fluxa-demo/living/curtains/open/set",
+                  "close_command_topic": "fluxa-demo/living/curtains/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/living/curtains/stop/set",
+                  "payload_stop": "STOP",
+                  "position": {
+                    "command_topic": "fluxa-demo/living/curtains/position/set",
+                    "state_topic": "fluxa-demo/living/curtains/position/state",
+                    "position_open": 100,
+                    "position_close": 0,
+                    "help_position_open": 95,
+                    "help_position_close": 5
+                  }
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Жалюзи",
+                  "subtitle": "Кабинет",
+                  "icon_open": "󱨫",
+                  "icon_close": "󱨬",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/office/blinds/open/set",
+                  "close_command_topic": "fluxa-demo/office/blinds/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/office/blinds/stop/set",
+                  "payload_stop": "STOP",
+                  "position": {
+                    "command_topic": "fluxa-demo/office/blinds/position/set",
+                    "state_topic": "fluxa-demo/office/blinds/position/state",
+                    "position_open": 100,
+                    "position_close": 0,
+                    "help_position_open": 95,
+                    "help_position_close": 5
+                  },
+                  "lamella": {
+                    "open_command_topic": "fluxa-demo/office/blinds/lamella/open/set",
+                    "close_command_topic": "fluxa-demo/office/blinds/lamella/close/set",
+                    "payload_open": "OPEN",
+                    "payload_close": "CLOSE",
+                    "stop_command_topic": "fluxa-demo/office/blinds/lamella/stop/set",
+                    "payload_stop": "STOP"
+                  }
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Тюль",
+                  "subtitle": "Гостиная",
+                  "icon_open": "󱡆",
+                  "icon_close": "󱡇",
+                  "orientation": "horizontal",
+                  "open_command_topic": "fluxa-demo/living/sheer/open/set",
+                  "close_command_topic": "fluxa-demo/living/sheer/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "position": {
+                    "command_topic": "fluxa-demo/living/sheer/position/set",
+                    "state_topic": "fluxa-demo/living/sheer/position/state",
+                    "position_open": 100,
+                    "position_close": 0,
+                    "help_position_open": 95,
+                    "help_position_close": 5
+                  }
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Рулонная",
+                  "subtitle": "Спальня",
+                  "icon_open": "󱩫",
+                  "icon_close": "󱩬",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/bedroom/roller/open/set",
+                  "close_command_topic": "fluxa-demo/bedroom/roller/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/bedroom/roller/stop/set",
+                  "payload_stop": "STOP",
+                  "position": {
+                    "command_topic": "fluxa-demo/bedroom/roller/position/set",
+                    "state_topic": "fluxa-demo/bedroom/roller/position/state",
+                    "position_open": 0,
+                    "position_close": 100,
+                    "help_position_open": 5,
+                    "help_position_close": 95
+                  }
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Экран",
+                  "subtitle": "Гостиная",
+                  "icon_open": "󰐯",
+                  "icon_close": "󱠍",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/living/screen/open/set",
+                  "close_command_topic": "fluxa-demo/living/screen/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/living/screen/stop/set",
+                  "payload_stop": "STOP",
+                  "position": {
+                    "command_topic": "fluxa-demo/living/screen/position/set",
+                    "state_topic": "fluxa-demo/living/screen/position/state",
+                    "position_open": 100,
+                    "position_close": 0,
+                    "help_position_open": 95,
+                    "help_position_close": 5
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Портьеры",
+                  "subtitle": "Спальня",
+                  "icon_open": "󱡆",
+                  "icon_close": "󱡇",
+                  "orientation": "horizontal",
+                  "open_command_topic": "fluxa-demo/bedroom/curtains/open/set",
+                  "close_command_topic": "fluxa-demo/bedroom/curtains/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE"
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Жалюзи",
+                  "subtitle": "Кухня",
+                  "icon_open": "󱨫",
+                  "icon_close": "󱨬",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/kitchen/blinds/open/set",
+                  "close_command_topic": "fluxa-demo/kitchen/blinds/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/kitchen/blinds/stop/set",
+                  "payload_stop": "STOP",
+                  "lamella": {
+                    "open_command_topic": "fluxa-demo/kitchen/blinds/lamella/open/set",
+                    "close_command_topic": "fluxa-demo/kitchen/blinds/lamella/close/set",
+                    "payload_open": "OPEN",
+                    "payload_close": "CLOSE"
+                  }
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Рулонная",
+                  "subtitle": "Кабинет",
+                  "icon_open": "󱩫",
+                  "icon_close": "󱩬",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/office/roller/open/set",
+                  "close_command_topic": "fluxa-demo/office/roller/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/office/roller/stop/set",
+                  "payload_stop": "STOP"
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Тюль",
+                  "subtitle": "Спальня",
+                  "icon_open": "󱡆",
+                  "icon_close": "󱡇",
+                  "orientation": "horizontal",
+                  "open_command_topic": "fluxa-demo/bedroom/sheer/open/set",
+                  "close_command_topic": "fluxa-demo/bedroom/sheer/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE"
+                }
+              },
+              {
+                "type": "cover",
+                "data": {
+                  "title": "Рольставни",
+                  "subtitle": "Терраса",
+                  "icon_open": "󱄞",
+                  "icon_close": "󱄜",
+                  "orientation": "vertical",
+                  "open_command_topic": "fluxa-demo/terrace/shutter/open/set",
+                  "close_command_topic": "fluxa-demo/terrace/shutter/close/set",
+                  "payload_open": "OPEN",
+                  "payload_close": "CLOSE",
+                  "stop_command_topic": "fluxa-demo/terrace/shutter/stop/set",
+                  "payload_stop": "STOP"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Климат",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "climate",
+                "data": {
+                  "title": "Кондиционер",
+                  "icon": "󰀛",
+                  "color": "color_blue",
+                  "settings_title": "Кондиционер в гостиной",
+                  "unit": "°C",
+                  "current_state_topic": "fluxa-demo/living/temperature/state",
+                  "power_command_topic": "fluxa-demo/living/ac/power/set",
+                  "power_state_topic": "fluxa-demo/living/ac/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "optimistic": false,
+                  "target": {
+                    "command_topic": "fluxa-demo/living/ac/target/set",
+                    "state_topic": "fluxa-demo/living/ac/target/state",
+                    "min": 16,
+                    "max": 30,
+                    "step": 0.5
+                  },
+                  "modes": {
+                    "state_topic": "fluxa-demo/living/ac/mode/state",
+                    "command_topic": "fluxa-demo/living/ac/mode/set",
+                    "options": [
+                      {
+                        "title": "Авто",
+                        "icon": "󱰠",
+                        "color": "color_green",
+                        "payload": "AUTO"
+                      },
+                      {
+                        "title": "Охлаждение",
+                        "icon": "󰜗",
+                        "color": "color_blue",
+                        "payload": "COOL"
+                      },
+                      {
+                        "title": "Обогрев",
+                        "icon": "󰈸",
+                        "color": "color_orange",
+                        "payload": "HEAT"
+                      },
+                      {
+                        "title": "Вентиляция",
+                        "icon": "󰈐",
+                        "color": "color_cyan",
+                        "payload": "FAN"
+                      }
+                    ]
+                  },
+                  "extra_modes": {
+                    "title": "Вентиляция",
+                    "state_topic": "fluxa-demo/living/ac/fan/state",
+                    "command_topic": "fluxa-demo/living/ac/fan/set",
+                    "options": [
+                      {
+                        "title": "Авто",
+                        "icon": "󱜝",
+                        "payload": "AUTO"
+                      },
+                      {
+                        "title": "Скорость 1",
+                        "icon": "󱑲",
+                        "payload": "1"
+                      },
+                      {
+                        "title": "Скорость 2",
+                        "icon": "󱑳",
+                        "payload": "2"
+                      },
+                      {
+                        "title": "Скорость 3",
+                        "icon": "󱑴",
+                        "payload": "3"
+                      }
+                    ]
+                  },
+                  "settings": [
+                    {
+                      "type": "switch",
+                      "title": "Качание заслонки",
+                      "state_topic": "fluxa-demo/living/ac/swing/state",
+                      "command_topic": "fluxa-demo/living/ac/swing/set",
+                      "payload_on": "ON",
+                      "payload_off": "OFF",
+                      "optimistic": false
+                    },
+                    {
+                      "type": "switch",
+                      "title": "Ночной режим",
+                      "state_topic": "fluxa-demo/living/ac/night/state",
+                      "command_topic": "fluxa-demo/living/ac/night/set",
+                      "payload_on": "ON",
+                      "payload_off": "OFF",
+                      "optimistic": false
+                    }
+                  ],
+                  "subtitle": "Гостиная"
+                }
+              },
+              {
+                "type": "climate",
+                "data": {
+                  "title": "Тёплый пол",
+                  "subtitle": "Ванная",
+                  "settings_title": "Тёплый пол в ванной",
+                  "icon": "󱪯",
+                  "color": "color_orange",
+                  "unit": "°C",
+                  "current_state_topic": "fluxa-demo/bathroom/floor/state",
+                  "power_command_topic": "fluxa-demo/climate/bathroom/power/set",
+                  "power_state_topic": "fluxa-demo/climate/bathroom/power/state",
+                  "payload_on": "1",
+                  "payload_off": "0",
+                  "target": {
+                    "command_topic": "fluxa-demo/climate/bathroom/target/set",
+                    "state_topic": "fluxa-demo/climate/bathroom/target/state",
+                    "min": 5,
+                    "max": 40,
+                    "step": 1
+                  },
+                  "sensors": [
+                    {
+                      "icon": "󰔏",
+                      "state_topic": "fluxa-demo/bathroom/temperature/state",
+                      "unit": "°C"
+                    },
+                    {
+                      "icon": "󰖎",
+                      "state_topic": "fluxa-demo/bathroom/humidity/state",
+                      "unit": "%"
+                    }
+                  ]
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "climate",
+                "data": {
+                  "title": "Увлажнитель",
+                  "settings_title": "Увлажнитель",
+                  "icon": "󰖌",
+                  "color": "color_cyan",
+                  "unit": "%",
+                  "current_state_topic": "fluxa-demo/living/humidity/state",
+                  "power_command_topic": "fluxa-demo/climate/humidifier/power/set",
+                  "power_state_topic": "fluxa-demo/climate/humidifier/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "target": {
+                    "command_topic": "fluxa-demo/climate/humidifier/target/set",
+                    "state_topic": "fluxa-demo/climate/humidifier/target/state",
+                    "min": 30,
+                    "max": 80,
+                    "step": 5
+                  },
+                  "subtitle": "Гостиная"
+                }
+              },
+              {
+                "type": "climate",
+                "data": {
+                  "title": "Фанкойл",
+                  "settings_title": "Фанкойл кабинета",
+                  "icon": "󰈐",
+                  "color": "color_mint",
+                  "unit": "°C",
+                  "current_state_topic": "fluxa-demo/office/temperature/state",
+                  "power_command_topic": "fluxa-demo/climate/office/power/set",
+                  "power_state_topic": "fluxa-demo/climate/office/power/state",
+                  "payload_on": "true",
+                  "payload_off": "false",
+                  "target": {
+                    "command_topic": "fluxa-demo/climate/office/target/set",
+                    "state_topic": "fluxa-demo/climate/office/target/state",
+                    "min": 15.5,
+                    "max": 29.5,
+                    "step": 0.5
+                  },
+                  "modes": {
+                    "command_topic": "fluxa-demo/climate/office/mode/set",
+                    "state_topic": "fluxa-demo/climate/office/mode/state",
+                    "options": [
+                      {
+                        "title": "Холод",
+                        "icon": "󰜗",
+                        "color": "color_blue",
+                        "payload": "COOL"
+                      },
+                      {
+                        "title": "Тепло",
+                        "icon": "󰈸",
+                        "color": "color_red",
+                        "payload": "HEAT"
+                      }
+                    ]
+                  },
+                  "sensors": [
+                    {
+                      "unit": "°C",
+                      "state_topic": "fluxa-demo/climate/office/supply/state",
+                      "icon": "󰔏"
+                    }
+                  ],
+                  "subtitle": "Кабинет"
+                }
+              },
+              {
+                "type": "climate",
+                "data": {
+                  "title": "Вентиляция",
+                  "settings_title": "Вентиляция спальни",
+                  "icon": "󰈐",
+                  "color": "color_green",
+                  "unit": "м³/ч",
+                  "current_state_topic": "fluxa-demo/climate/bedroom/current/state",
+                  "power_command_topic": "fluxa-demo/climate/bedroom/power/set",
+                  "power_state_topic": "fluxa-demo/climate/bedroom/power/state",
+                  "payload_on": "RUN",
+                  "payload_off": "STOP",
+                  "target": {
+                    "command_topic": "fluxa-demo/climate/bedroom/target/set",
+                    "state_topic": "fluxa-demo/climate/bedroom/target/state",
+                    "min": 50,
+                    "max": 300,
+                    "step": 10
+                  },
+                  "extra_modes": {
+                    "title": "Профиль",
+                    "command_topic": "fluxa-demo/climate/bedroom/profile/set",
+                    "state_topic": "fluxa-demo/climate/bedroom/profile/state",
+                    "options": [
+                      {
+                        "title": "Ночь",
+                        "payload": "NIGHT",
+                        "icon": "󰖔"
+                      },
+                      {
+                        "title": "День",
+                        "payload": "DAY",
+                        "icon": "󰖙"
+                      }
+                    ]
+                  },
+                  "settings": [
+                    {
+                      "type": "text_read_only",
+                      "title": "Фильтр",
+                      "state_topic": "fluxa-demo/climate/bedroom/filter/state"
+                    },
+                    {
+                      "type": "range",
+                      "title": "Таймер",
+                      "state_topic": "fluxa-demo/climate/bedroom/timer/state",
+                      "command_topic": "fluxa-demo/climate/bedroom/timer/set",
+                      "min": 0,
+                      "max": 120,
+                      "step": 15,
+                      "unit": "мин"
+                    }
+                  ],
+                  "subtitle": "Спальня"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "sensors": [
+        {
+          "title": "Температура",
+          "unit": "°C",
+          "state_topic": "fluxa-demo/living/temperature/state"
+        },
+        {
+          "title": "Влажность",
+          "unit": "%",
+          "state_topic": "fluxa-demo/living/humidity/state"
+        }
+      ]
+    },
+    {
+      "title": "Музыка",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "music",
+                "data": {
+                  "title": "Колонка",
+                  "settings_title": "Колонка · Гостиная",
+                  "icon": "󰓃",
+                  "track": {
+                    "title_state_topic": "fluxa-demo/living/player/track/state",
+                    "artist_state_topic": "fluxa-demo/living/player/artist/state"
+                  },
+                  "playback": {
+                    "play_command_topic": "fluxa-demo/living/player/play/set",
+                    "payload_play": "PLAY",
+                    "state_topic": "fluxa-demo/living/player/playback/state",
+                    "pause_command_topic": "fluxa-demo/living/player/pause/set",
+                    "payload_pause": "PAUSE",
+                    "state_playing": "PLAYING",
+                    "state_paused": "PAUSED"
+                  },
+                  "volume": {
+                    "command_topic": "fluxa-demo/living/player/volume/set",
+                    "state_topic": "fluxa-demo/living/player/volume/state",
+                    "min": 0,
+                    "max": 100,
+                    "step": 5
+                  },
+                  "navigation": {
+                    "previous_command_topic": "fluxa-demo/living/player/previous/set",
+                    "next_command_topic": "fluxa-demo/living/player/next/set",
+                    "payload_previous": "1",
+                    "payload_next": "1"
+                  },
+                  "mute": {
+                    "command_topic": "fluxa-demo/living/player/mute/set",
+                    "state_topic": "fluxa-demo/living/player/mute/state",
+                    "payload_muted": "1",
+                    "payload_unmuted": "0"
+                  },
+                  "sources": [
+                    {
+                      "title": "Радио",
+                      "icon": "󰐹",
+                      "command_topic": "fluxa-demo/living/player/source/set",
+                      "state_topic": "fluxa-demo/living/player/source/state",
+                      "payload": "radio"
+                    },
+                    {
+                      "title": "Bluetooth",
+                      "icon": "󰂯",
+                      "command_topic": "fluxa-demo/living/player/source/set",
+                      "state_topic": "fluxa-demo/living/player/source/state",
+                      "payload": "bluetooth"
+                    }
+                  ],
+                  "display": {
+                    "type": "track"
+                  },
+                  "power_command_topic": "fluxa-demo/living/player/power/set",
+                  "power_state_topic": "fluxa-demo/living/player/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "subtitle": "Гостиная"
+                }
+              },
+              {
+                "type": "music",
+                "data": {
+                  "title": "Акустика",
+                  "settings_title": "Акустика · Кабинет",
+                  "icon": "󰝚",
+                  "track": {
+                    "title_state_topic": "fluxa-demo/office/player/track/state",
+                    "artist_state_topic": "fluxa-demo/office/player/artist/state"
+                  },
+                  "playback": {
+                    "play_command_topic": "fluxa-demo/office/player/play/set",
+                    "payload_play": "PLAY",
+                    "state_topic": "fluxa-demo/office/player/playback/state",
+                    "pause_command_topic": "fluxa-demo/office/player/pause/set",
+                    "payload_pause": "PAUSE",
+                    "state_playing": "PLAYING",
+                    "state_paused": "PAUSED"
+                  },
+                  "volume": {
+                    "command_topic": "fluxa-demo/office/player/volume/set",
+                    "state_topic": "fluxa-demo/office/player/volume/state",
+                    "min": 0,
+                    "max": 100,
+                    "step": 5
+                  },
+                  "navigation": {
+                    "previous_command_topic": "fluxa-demo/office/player/previous/set",
+                    "next_command_topic": "fluxa-demo/office/player/next/set",
+                    "payload_previous": "1",
+                    "payload_next": "1"
+                  },
+                  "mute": {
+                    "command_topic": "fluxa-demo/office/player/mute/set",
+                    "state_topic": "fluxa-demo/office/player/mute/state",
+                    "payload_muted": "1",
+                    "payload_unmuted": "0"
+                  },
+                  "sources": [
+                    {
+                      "title": "Радио",
+                      "icon": "󰐹",
+                      "command_topic": "fluxa-demo/office/player/source/set",
+                      "state_topic": "fluxa-demo/office/player/source/state",
+                      "payload": "radio"
+                    },
+                    {
+                      "title": "Bluetooth",
+                      "icon": "󰂯",
+                      "command_topic": "fluxa-demo/office/player/source/set",
+                      "state_topic": "fluxa-demo/office/player/source/state",
+                      "payload": "bluetooth"
+                    }
+                  ],
+                  "display": {
+                    "type": "source"
+                  },
+                  "power_command_topic": "fluxa-demo/office/player/power/set",
+                  "power_state_topic": "fluxa-demo/office/player/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "subtitle": "Кабинет"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "music",
+                "data": {
+                  "title": "Радио",
+                  "settings_title": "Радио · Кухня",
+                  "icon": "󰐹",
+                  "playback": {
+                    "play_command_topic": "fluxa-demo/kitchen/player/play/set",
+                    "payload_play": "PLAY",
+                    "state_topic": "fluxa-demo/kitchen/player/playback/state",
+                    "pause_command_topic": "fluxa-demo/kitchen/player/pause/set",
+                    "payload_pause": "PAUSE",
+                    "state_playing": "PLAYING",
+                    "state_paused": "PAUSED"
+                  },
+                  "volume": {
+                    "command_topic": "fluxa-demo/kitchen/player/volume/set",
+                    "state_topic": "fluxa-demo/kitchen/player/volume/state",
+                    "min": 0,
+                    "max": 100,
+                    "step": 5
+                  },
+                  "navigation": {
+                    "previous_command_topic": "fluxa-demo/kitchen/player/previous/set",
+                    "next_command_topic": "fluxa-demo/kitchen/player/next/set",
+                    "payload_previous": "1",
+                    "payload_next": "1"
+                  },
+                  "mute": {
+                    "command_topic": "fluxa-demo/kitchen/player/mute/set",
+                    "state_topic": "fluxa-demo/kitchen/player/mute/state",
+                    "payload_muted": "1",
+                    "payload_unmuted": "0"
+                  },
+                  "display": {
+                    "type": "volume"
+                  },
+                  "power_command_topic": "fluxa-demo/kitchen/player/power/set",
+                  "power_state_topic": "fluxa-demo/kitchen/player/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "subtitle": "Кухня"
+                }
+              },
+              {
+                "type": "music",
+                "data": {
+                  "title": "Колонка",
+                  "settings_title": "Колонка · Спальня",
+                  "icon": "󰓃",
+                  "track": {
+                    "title_state_topic": "fluxa-demo/bedroom/player/track/state",
+                    "artist_state_topic": "fluxa-demo/bedroom/player/artist/state"
+                  },
+                  "playback": {
+                    "play_command_topic": "fluxa-demo/bedroom/player/play/set",
+                    "payload_play": "PLAY",
+                    "state_topic": "fluxa-demo/bedroom/player/playback/state",
+                    "pause_command_topic": "fluxa-demo/bedroom/player/pause/set",
+                    "payload_pause": "PAUSE",
+                    "state_playing": "PLAYING",
+                    "state_paused": "PAUSED"
+                  },
+                  "volume": {
+                    "command_topic": "fluxa-demo/bedroom/player/volume/set",
+                    "state_topic": "fluxa-demo/bedroom/player/volume/state",
+                    "min": 0,
+                    "max": 100,
+                    "step": 5
+                  },
+                  "navigation": {
+                    "previous_command_topic": "fluxa-demo/bedroom/player/previous/set",
+                    "next_command_topic": "fluxa-demo/bedroom/player/next/set",
+                    "payload_previous": "1",
+                    "payload_next": "1"
+                  },
+                  "mute": {
+                    "command_topic": "fluxa-demo/bedroom/player/mute/set",
+                    "state_topic": "fluxa-demo/bedroom/player/mute/state",
+                    "payload_muted": "1",
+                    "payload_unmuted": "0"
+                  },
+                  "display": {
+                    "type": "power"
+                  },
+                  "power_command_topic": "fluxa-demo/bedroom/player/power/set",
+                  "power_state_topic": "fluxa-demo/bedroom/player/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "subtitle": "Спальня"
+                }
+              },
+              {
+                "type": "music",
+                "data": {
+                  "title": "Музыка",
+                  "settings_title": "Музыка · Терраса",
+                  "icon": "󰎇",
+                  "playback": {
+                    "play_command_topic": "fluxa-demo/terrace/player/play/set",
+                    "payload_play": "PLAY"
+                  },
+                  "volume": {
+                    "command_topic": "fluxa-demo/terrace/player/volume/set",
+                    "state_topic": "fluxa-demo/terrace/player/volume/state",
+                    "min": 0,
+                    "max": 100,
+                    "step": 5
+                  },
+                  "navigation": {
+                    "previous_command_topic": "fluxa-demo/terrace/player/previous/set",
+                    "next_command_topic": "fluxa-demo/terrace/player/next/set",
+                    "payload_previous": "1",
+                    "payload_next": "1"
+                  },
+                  "subtitle": "Терраса",
+                  "display": {
+                    "type": "none"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Устройства",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "device",
+                "data": {
+                  "title": "Вентиляция",
+                  "settings_title": "Управление вентиляцией",
+                  "icon": "󰈐",
+                  "color": "color_mint",
+                  "state_topic": "fluxa-demo/living/ventilation/summary/state",
+                  "power_command_topic": "fluxa-demo/living/ventilation/power/set",
+                  "power_state_topic": "fluxa-demo/living/ventilation/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "availability_mode": "all",
+                  "availability": [
+                    {
+                      "topic": "fluxa-demo/living/ventilation/bridge/status",
+                      "payload_available": "online",
+                      "payload_not_available": "offline"
+                    },
+                    {
+                      "topic": "fluxa-demo/living/ventilation/error",
+                      "payload_available": ""
+                    }
+                  ],
+                  "settings": [
+                    {
+                      "type": "pushbutton",
+                      "title": "Запустить продувку",
+                      "command_topic": "fluxa-demo/living/ventilation/purge/set",
+                      "payload": "START"
+                    },
+                    {
+                      "type": "switch",
+                      "title": "Ночной режим",
+                      "command_topic": "fluxa-demo/living/ventilation/night/set",
+                      "state_topic": "fluxa-demo/living/ventilation/night/state",
+                      "payload_on": "1",
+                      "payload_off": "0",
+                      "optimistic": true
+                    },
+                    {
+                      "type": "text",
+                      "title": "Имя установки",
+                      "command_topic": "fluxa-demo/living/ventilation/label/set",
+                      "state_topic": "fluxa-demo/living/ventilation/label/state"
+                    },
+                    {
+                      "type": "text_read_only",
+                      "title": "Фильтр",
+                      "state_topic": "fluxa-demo/living/ventilation/filter/state"
+                    },
+                    {
+                      "type": "enum",
+                      "title": "Режим",
+                      "command_topic": "fluxa-demo/living/ventilation/mode/set",
+                      "state_topic": "fluxa-demo/living/ventilation/mode/state",
+                      "options": [
+                        {
+                          "title": "Авто",
+                          "payload": "AUTO"
+                        },
+                        {
+                          "title": "Ручной",
+                          "payload": "MANUAL"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "range",
+                      "title": "Скорость",
+                      "command_topic": "fluxa-demo/living/ventilation/speed/set",
+                      "state_topic": "fluxa-demo/living/ventilation/speed/state",
+                      "min": 0,
+                      "max": 100,
+                      "step": 5,
+                      "unit": "%"
+                    }
+                  ],
+                  "subtitle": "Гостиная"
+                }
+              },
+              {
+                "type": "device",
+                "data": {
+                  "title": "Домофон",
+                  "settings_title": "Домофон",
+                  "icon": "󰡩",
+                  "color": "color_green",
+                  "settings": [
+                    {
+                      "type": "pushbutton",
+                      "title": "Открыть дверь",
+                      "command_topic": "fluxa-demo/device/intercom/open/set",
+                      "payload": "OPEN"
+                    }
+                  ],
+                  "subtitle": "Прихожая"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "device",
+                "data": {
+                  "title": "Бойлер",
+                  "settings_title": "Бойлер",
+                  "icon": "󰾒",
+                  "color": "color_orange",
+                  "settings": [
+                    {
+                      "type": "range",
+                      "title": "Температура",
+                      "state_topic": "fluxa-demo/device/boiler/temperature/state",
+                      "command_topic": "fluxa-demo/device/boiler/temperature/set",
+                      "min": 30,
+                      "max": 80,
+                      "step": 0.5,
+                      "unit": "°C"
+                    }
+                  ],
+                  "subtitle": "Ванная",
+                  "state_topic": "fluxa-demo/device/boiler/summary/state",
+                  "power_command_topic": "fluxa-demo/device/boiler/power/set",
+                  "power_state_topic": "fluxa-demo/device/boiler/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF"
+                }
+              },
+              {
+                "type": "device",
+                "data": {
+                  "title": "Счётчик",
+                  "settings_title": "Электросчётчик",
+                  "icon": "󱐋",
+                  "color": "color_yellow",
+                  "state_topic": "fluxa-demo/device/meter/value/state",
+                  "settings": [
+                    {
+                      "type": "text_read_only",
+                      "title": "Текущее значение",
+                      "state_topic": "fluxa-demo/device/meter/value/state"
+                    }
+                  ],
+                  "subtitle": "Энергия"
+                }
+              },
+              {
+                "type": "device",
+                "data": {
+                  "title": "Розетка",
+                  "settings_title": "Розетка",
+                  "icon": "󰟧",
+                  "color": "color_mint",
+                  "power_command_topic": "fluxa-demo/device/socket/power/set",
+                  "power_state_topic": "fluxa-demo/device/socket/power/state",
+                  "payload_on": "ON",
+                  "payload_off": "OFF",
+                  "settings": [
+                    {
+                      "type": "switch",
+                      "title": "Индикация",
+                      "state_topic": "fluxa-demo/device/socket/indicator/state",
+                      "command_topic": "fluxa-demo/device/socket/indicator/set",
+                      "payload_on": "ON",
+                      "payload_off": "OFF",
+                      "optimistic": false
+                    }
+                  ],
+                  "subtitle": "Терраса"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Датчики",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Температура",
+                  "unit": "°C",
+                  "state_topic": "fluxa-demo/living/temperature/state",
+                  "min": 0,
+                  "low_threshold": 18,
+                  "high_threshold": 26,
+                  "max": 40,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Влажность",
+                  "unit": "%",
+                  "state_topic": "fluxa-demo/living/humidity/state",
+                  "min": 0,
+                  "low_threshold": 35,
+                  "high_threshold": 60,
+                  "max": 100,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "CO₂",
+                  "unit": "ppm",
+                  "state_topic": "fluxa-demo/living/co2/state",
+                  "min": 350,
+                  "low_threshold": 800,
+                  "high_threshold": 1200,
+                  "max": 2000,
+                  "low_color": "color_green",
+                  "normal_color": "color_yellow",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Освещённость",
+                  "unit": "лк",
+                  "state_topic": "fluxa-demo/living/lux/state",
+                  "min": 0,
+                  "low_threshold": 100,
+                  "high_threshold": 1000,
+                  "max": 2000,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Давление",
+                  "unit": "гПа",
+                  "state_topic": "fluxa-demo/living/pressure/state",
+                  "min": 900,
+                  "low_threshold": 980,
+                  "high_threshold": 1030,
+                  "max": 1100,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Тёплый пол",
+                  "unit": "°C",
+                  "state_topic": "fluxa-demo/bathroom/floor/state",
+                  "min": 5,
+                  "low_threshold": 20,
+                  "high_threshold": 30,
+                  "max": 40,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Кабинет",
+                  "unit": "°C",
+                  "state_topic": "fluxa-demo/office/temperature/state",
+                  "min": 0,
+                  "low_threshold": 18,
+                  "high_threshold": 26,
+                  "max": 40,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Воздух в ванной",
+                  "unit": "°C",
+                  "state_topic": "fluxa-demo/bathroom/temperature/state",
+                  "min": 0,
+                  "low_threshold": 18,
+                  "high_threshold": 27,
+                  "max": 40,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "Влажность, ванна",
+                  "unit": "%",
+                  "state_topic": "fluxa-demo/bathroom/humidity/state",
+                  "min": 0,
+                  "low_threshold": 35,
+                  "high_threshold": 70,
+                  "max": 100,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              },
+              {
+                "type": "sensor",
+                "data": {
+                  "title": "На улице",
+                  "unit": "°C",
+                  "state_topic": "fluxa-demo/outdoor/temperature/state",
+                  "min": -40,
+                  "low_threshold": 0,
+                  "high_threshold": 28,
+                  "max": 50,
+                  "low_color": "color_blue",
+                  "normal_color": "color_green",
+                  "high_color": "color_red"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Бинарные датчики",
+      "pages": [
+        {
+          "columns": {
+            "left": [
+              {
+                "type": "binary_sensor",
+                "data": {
+                  "title": "Входная дверь",
+                  "subtitle": "Прихожая",
+                  "icon_on": "󰠜",
+                  "icon_off": "󰠛",
+                  "color": "color_yellow",
+                  "state_topic": "fluxa-demo/hall/door/state",
+                  "payload_on": "1",
+                  "payload_off": "0",
+                  "label_on": "Открыта",
+                  "label_off": "Закрыта"
+                }
+              },
+              {
+                "type": "binary_sensor",
+                "data": {
+                  "title": "Протечка",
+                  "subtitle": "Под мойкой",
+                  "icon_on": "󱔃",
+                  "icon_off": "󱔈",
+                  "color": "color_red",
+                  "state_topic": "fluxa-demo/kitchen/leak/state",
+                  "payload_on": "wet",
+                  "payload_off": "dry",
+                  "label_on": "Мокро",
+                  "label_off": "Сухо"
+                }
+              }
+            ],
+            "right": [
+              {
+                "type": "binary_sensor",
+                "data": {
+                  "title": "Движение",
+                  "subtitle": "Коридор",
+                  "icon_on": "󰶑",
+                  "icon_off": "󱐵",
+                  "color": "color_blue",
+                  "state_topic": "fluxa-demo/hall/motion/state",
+                  "payload_on": "1",
+                  "payload_off": "0",
+                  "label_on": "Есть",
+                  "label_off": "Тихо"
+                }
+              },
+              {
+                "type": "binary_sensor",
+                "data": {
+                  "title": "Окно",
+                  "subtitle": "Кухня",
+                  "icon_on": "󱇜",
+                  "icon_off": "󱇛",
+                  "color": "color_yellow",
+                  "state_topic": "fluxa-demo/kitchen/window/state",
+                  "payload_on": "1",
+                  "payload_off": "0",
+                  "label_on": "Открыто",
+                  "label_off": "Закрыто"
+                }
+              },
+              {
+                "type": "binary_sensor",
+                "data": {
+                  "title": "Протечка",
+                  "subtitle": "Ванная",
+                  "icon_on": "󱔃",
+                  "icon_off": "󱔈",
+                  "color": "color_red",
+                  "state_topic": "fluxa-demo/bathroom/leak/state",
+                  "payload_on": "wet",
+                  "payload_off": "dry",
+                  "label_on": "Мокро",
+                  "label_off": "Сухо",
+                  "availability_mode": "latest",
+                  "availability": [
+                    {
+                      "topic": "fluxa-demo/bathroom/leak/status",
+                      "payload_available": "online",
+                      "payload_not_available": "offline"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

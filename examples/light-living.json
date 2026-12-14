@@ -1,0 +1,21 @@
+{
+  "name": "Свет в гостиной",
+  "parameters": [
+    {
+      "label": "Светильник",
+      "kind": "topic-segment"
+    }
+  ],
+  "block": {
+    "type": "light",
+    "data": {
+      "icon": "󰌵",
+      "power_command_topic": "fluxa-demo/living/{{Светильник}}/power/set",
+      "power_state_topic": "fluxa-demo/living/{{Светильник}}/power/state",
+      "payload_on": "ON",
+      "payload_off": "OFF",
+      "title": "Люстра",
+      "subtitle": "Гостиная"
+    }
+  }
+}
