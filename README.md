@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/skirell-engineers/fluxa-configurator-releases/releases/latest"><img src="images/download.png" width="245" alt="Скачать для Windows"></a>
+  <a href="https://github.com/skirell/fluxa-configurator-v2/releases/latest"><img src="images/download.png" width="245" alt="Скачать для Windows"></a>
 </p>
 
 <p align="center">
@@ -13,15 +13,24 @@
   <a href="https://t.me/skirell_manager">Поддержка</a>
 </p>
 
-**Fluxa Configurator** позволяет собрать меню панели без ручного редактирования JSON. Расположите свет, шторы и климат на одной странице, добавьте показания датчиков в заголовок комнаты и посмотрите результат на компьютере. Панель для этого не нужна.
+**Fluxa Configurator 2** позволяет собрать меню панели без ручного редактирования JSON. Расположите свет, шторы и климат на одной странице, добавьте показания датчиков в заголовок комнаты и посмотрите результат на компьютере. Панель для этого не нужна.
 
 [![Редактор с открытой гостиной. Слева комнаты и страницы, в центре макет панели, справа оформление люстры](images/editor.png)](images/editor.png)
 
 ## Попробуйте на примере гостиной
 
-Примеры рассчитаны на **Fluxa 2.0** с меню из комнат и страниц. Если у вас уже настроена панель с другим форматом меню, сохраните её конфигурацию перед переходом.
+Примеры рассчитаны на **Fluxa 2.0** с меню из комнат и страниц. Для панели **1.4.0** используйте [прежний редактор 1.1.2](https://github.com/skirell/fluxa-configurator/releases/tag/v1.1.2). Обе программы можно установить рядом.
 
-1. Откройте [последний выпуск](https://github.com/skirell-engineers/fluxa-configurator-releases/releases/latest). В разделе **Assets** скачайте установщик `.exe` и запустите его.
+<details>
+<summary>Как перейти с Fluxa Configurator 2.5.0</summary>
+
+Сохраните открытые проекты в JSON или `.fluxa` и экспортируйте шаблоны. Установите **Fluxa Configurator 2** в отдельную папку. В новой программе откройте копии проектов и импортируйте шаблоны. Старые черновики останутся в прежнем редакторе.
+
+Версия 2.0.0 начинает отдельную линейку. Редактор 2.5.0 не предложит её автоматически.
+
+</details>
+
+1. Откройте [последний выпуск](https://github.com/skirell/fluxa-configurator-v2/releases/latest). В разделе **Assets** скачайте установщик `.exe` для Windows x64 и запустите его. Оставьте предложенную папку установки.
 2. Откройте [DATA.json](examples/DATA.json) на GitHub и нажмите **Download raw file**. В конфигураторе выберите **Открыть файл** и укажите скачанный JSON.
 3. На первой странице гостиной выберите карточку **Люстра**. На вкладке **Оформление** поменяйте название или значок. В разделе **Состояние в макете** выберите «Выкл».
 4. Нажмите **Предпросмотр** и пролистайте остальные страницы. В макете можно менять состояния карточек без отправки команд устройствам.
@@ -83,4 +92,4 @@ fluxa-demo/living/light/power/state
 
 ---
 
-[Панели Fluxa](https://skirell.ru/fluxa) · [Документация](https://docs-fluxa.skirell.ru/latest/) · [Выпуски для Windows](https://github.com/skirell-engineers/fluxa-configurator-releases/releases) · [Написать в Telegram](https://t.me/skirell_manager) · [info@skirell.ru](mailto:info@skirell.ru)
+[Панели Fluxa](https://skirell.ru/fluxa) · [Документация](https://docs-fluxa.skirell.ru/latest/) · [Выпуски для Windows](https://github.com/skirell/fluxa-configurator-v2/releases) · [Написать в Telegram](https://t.me/skirell_manager) · [info@skirell.ru](mailto:info@skirell.ru)
